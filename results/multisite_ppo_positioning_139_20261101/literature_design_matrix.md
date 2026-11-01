@@ -1,0 +1,7 @@
+|文献|对象/站点|训练方式/配置|seed报告|跨年份评价|基线与指标|证据|
+|---|---|---|---|---|---|---|
+|Gautron et al., 2022|1默认Florida玉米案例；施肥/灌溉任务|单案例PPO；无本研究式五站独立训练；SB3 PPO；多站共同参数不适用|独立训练seed数未在所读Methods明确；1000测试episode不可当seed|独立WGEN随机序列；非固定真实多年留出|null/expert；回报、产量、水氮与损失|全文§4.1、§6.1及附录A；https://arxiv.org/html/2207.03270|
+|Wu et al., 2022, CVPRW|Iowa/Florida两地点玉米施氮|分别训练DQN/SAC；共享部分参数；DQN探索衰减Florida .994/Iowa .992；不能称完全统一|训练曲线5 trials；不外推所有表均为5-seed汇总|案例年份与WGEN；所读实验段未报告同类固定多年留出设计|生育阶段经验施氮；氮投入、淋失、吸氮、成熟生物量及回报；不是直接对比籽粒绝对产量|全文§4.1—4.4；https://arxiv.org/html/2204.10394|
+|Kallenberg et al., 2023, Environmental Data Science|3荷兰天气地点训练+法国气候测试；冬小麦施氮|多天气地点训练同一策略，法国测试不重训；区别于逐站训练；PPO默认参数及2×128网络；不据此判断无开发调参|主PPO15 runs；DQN附录5 runs|1990—2022奇数年训练、偶数年评价；另有气候OOD|SP/Ceres；氮、产量与回报|全文§2.2、附录A；https://doi.org/10.1017/eds.2023.28|
+|Saikai, Peake & Chenu, 2023, PLOS Water|1地点Goondiwindi小麦灌溉|单地点REINFORCE；未进行跨站参数设计；本研究不能声称优于其当地最优|训练固定Random(0)；30次测试是评估随机动作重复，非30训练seed|1981—2010训练，2011—2020测试|当地补水规则及profit-potential；利润、灌溉与作物状态|全文§2.4、§2.5及讨论；https://doi.org/10.1371/journal.pwat.0000169|
+|Alshehri, 2026, Water|站点数待全文核实|训练设计待全文核实；含七日天气与budget-pacing特征；具体统一性待核实|待全文核实|待全文核实|待全文核实；灌溉/收益；详细指标待全文核实|本地082参考记录+出版社索引内容；全文429受限，未据摘要判定缺实验；https://doi.org/10.3390/w18162031|

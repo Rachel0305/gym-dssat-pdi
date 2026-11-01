@@ -1,0 +1,85 @@
+{
+  "task": "Results 3.1 restructure",
+  "date": "2026-11-02",
+  "training_or_dssat_run": false,
+  "model_loaded": false,
+  "primary_policy_source": "results\\all_seed_diagnosis_075_20261029_attempt02\\all_120_seed_diagnosis_with_model_registry.csv",
+  "reference_source": "results\\section31_primary_reference_20261101\\frozen_primary_reference_means.csv",
+  "annual_yield_source": "results\\section31_primary_reference_20261101\\annual_yield_difference_all_40_seeds.csv",
+  "representative_rule": "For each site with candidates, select policy nearest to median yield among gain-or-N3 candidates; ties use lower seed ID.",
+  "representatives": {
+    "SY": 3,
+    "HL": 5,
+    "LC": 1,
+    "FQ": 2
+  },
+  "representative_action_logs": {
+    "SY": "benchmark_results\\231_sy_seed3_sya_originIC_expanded_action_maskableppo_seed3_extension\\daily_outputs\\SYA",
+    "HL": "benchmark_results\\8hl05_hl_seed5_8seed\\daily_outputs\\HLA",
+    "LC": "benchmark_results\\231_lc_seed1_lca_lowIC_expanded_action_maskableppo_seed1_extension\\daily_outputs\\LCA",
+    "FQ": "benchmark_results\\8fq02_fq_seed2_8seed\\daily_outputs\\FQA"
+  },
+  "frozen_references": {
+    "SY": "Expert",
+    "HL": "Expert",
+    "LC": "Farmer template",
+    "YC": "Expert",
+    "FQ": "Expert"
+  },
+  "gain_rule": "mean yield >= 101% of site frozen primary reference",
+  "N3_rule": "yield >=95%; water and N not above reference; at least one input reduced >=10%; <=15 mm share <=2/3; irrigation frequency <=1.5x expert",
+  "candidate_counts": [
+    {
+      "site": "SY",
+      "n_seed": 8,
+      "yield_gain_candidates": 1,
+      "yield_retention_resource_saving_N3": 4,
+      "overlap": 0,
+      "unique_candidates": 5,
+      "yield_gain_seeds": "1",
+      "N3_seeds": "0,3,5,6"
+    },
+    {
+      "site": "HL",
+      "n_seed": 8,
+      "yield_gain_candidates": 0,
+      "yield_retention_resource_saving_N3": 3,
+      "overlap": 0,
+      "unique_candidates": 3,
+      "yield_gain_seeds": "",
+      "N3_seeds": "5,6,7"
+    },
+    {
+      "site": "LC",
+      "n_seed": 8,
+      "yield_gain_candidates": 6,
+      "yield_retention_resource_saving_N3": 0,
+      "overlap": 0,
+      "unique_candidates": 6,
+      "yield_gain_seeds": "0,1,2,3,6,7",
+      "N3_seeds": ""
+    },
+    {
+      "site": "YC",
+      "n_seed": 8,
+      "yield_gain_candidates": 0,
+      "yield_retention_resource_saving_N3": 0,
+      "overlap": 0,
+      "unique_candidates": 0,
+      "yield_gain_seeds": "",
+      "N3_seeds": ""
+    },
+    {
+      "site": "FQ",
+      "n_seed": 8,
+      "yield_gain_candidates": 0,
+      "yield_retention_resource_saving_N3": 4,
+      "overlap": 0,
+      "unique_candidates": 4,
+      "yield_gain_seeds": "",
+      "N3_seeds": "2,3,4,6"
+    }
+  ],
+  "FQ_2018_daily_log_caveat": "final grnwt zero in selected archived action log; action timing only",
+  "YC_100K_daily_action_logs": "not found in reviewed archive"
+}

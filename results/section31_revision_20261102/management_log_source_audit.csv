@@ -1,0 +1,5 @@
+site,seed,checkpoint_step,annual_logs,years_complete,yield_summary_closure,irrigation_closure_abs_mm,nitrogen_closure_abs_kg_ha,allowed_use
+SY,3,100000,10,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023",matches_registry_within_1kg_ha,0.0,0.0,action schedule and descriptive closure
+HL,5,100000,10,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023",matches_registry_within_1kg_ha,0.0,0.0,action schedule and descriptive closure
+LC,1,100000,10,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023",matches_registry_within_1kg_ha,0.0,0.0,action schedule and descriptive closure
+FQ,2,100000,10,"2014,2015,2016,2017,2018,2019,2020,2021,2022,2023",mismatch_2018_invalid_zero,0.0,0.0,action schedule only; not yield comparison

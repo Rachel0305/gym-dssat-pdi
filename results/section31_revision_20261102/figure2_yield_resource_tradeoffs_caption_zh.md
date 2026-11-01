@@ -1,0 +1,1 @@
+**图2｜五站PPO策略的产量—灌溉及产量—施氮权衡。** 每个青绿色点表示一个历史天气组100K checkpoint策略（每站8个seed，共40个策略），深蓝空心圆标出满足N3保产节资操作筛查的策略，红色星形为冻结主参照。SY、HL、YC、FQ参照为专家方案，LC参照为农户记录模板。每个seed在两面板保持相同身份。该图展示全seed离散分布及相对主参照位置；不表示统计显著性。图件复用`results/section31_primary_reference_20261101/figure_section31_yield_water_nitrogen`，未重绘原始点。

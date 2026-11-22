@@ -1,0 +1,2 @@
+# PROMPT 056
+Screen all 80 existing 2023 replays (four algorithms, five sites, four forecast checkpoints) against the original paper baselines. Require at least one baseline irrigation overlap, zero forecast overlaps on the day before or day of observed rainfall >=25 mm, and positive seasonal irrigation. Report exact yield maintenance and a separate exploratory 1% tolerance. Also flag whether seasonal irrigation and nitrogen both fail to increase. Keep all records and use saved replays only.

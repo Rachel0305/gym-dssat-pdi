@@ -1,0 +1,2 @@
+# PPO benchmark figure pilot
+Build baseline, tail risk, seed variation, return, preference and management behavior figures from existing outputs. Label post hoc selections and incomplete evidence. Record whether missing items require archived evaluation, new instrumentation or new model training.

@@ -1,0 +1,2 @@
+# PPO archive follow-up audit
+For every delivery policy, reconcile candidate checkpoint tables by comparing annual metrics and model paths. Inventory model and training-log artifacts across project archives. Record coverage and evidence gaps. Use existing artifacts only.

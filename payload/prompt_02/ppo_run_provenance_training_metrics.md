@@ -1,0 +1,2 @@
+# PPO run provenance and training metrics
+Audit all 80 delivery slots and the documented HL 053, FQ 052 and YC 004_05 archives. Record run manifests, checkpoint availability and elapsed seconds, and summarize the final 50 completed episode returns when present. Preserve source labels, distinguish run identity from matching the delivery evaluation, and leave unsupported values blank. No retraining or replay.

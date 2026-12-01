@@ -1,0 +1,3 @@
+# PPO checkpoint and training-log audit
+
+Audit existing five-site PPO outputs without retraining or DSSAT replay. Use all policies in the 80-policy delivery table. Require all ten evaluation years (2014–2023) at 25k, 50k, 75k and 100k and match the 100k annual yield, irrigation and N fingerprint before linking an evaluation file. Record ambiguous matches and gaps. Report checkpoint yield and inputs. Keep reward fields source-specific pending reward-contract verification. Report runtime and 95% convergence only when comparable training logs support them.

@@ -1,0 +1,925 @@
+{
+  "output_root": "results/five_site_weather_ppo_joint_20261104",
+  "site_order": [
+    "SY",
+    "HL",
+    "LC",
+    "FQ",
+    "YC"
+  ],
+  "arms": [
+    "joint"
+  ],
+  "seeds": [
+    0
+  ],
+  "formal_steps": 100000,
+  "smoke_steps": 2000,
+  "checkpoint_interval": 1008,
+  "cpu_threads": 1,
+  "ppo": {
+    "learning_rate": 0.0003,
+    "gamma": 1.0,
+    "gae_lambda": 1.0,
+    "n_steps": 144,
+    "batch_size": 144,
+    "n_epochs": 5,
+    "ent_coef": 0.01,
+    "clip_range": 0.2,
+    "net_arch": [
+      64,
+      64
+    ]
+  },
+  "sites": {
+    "HL": {
+      "station": "HLA",
+      "input_profile": "lowIC",
+      "input_root": "DSSAT_auto_validation/multisite_new_cultivar_inputs_013_lowIC_manual",
+      "source_mzx": "DSSAT_auto_validation/multisite_new_cultivar_inputs_013_lowIC_manual/HL/CNHL0701_corrected_IC123.MZX",
+      "source_mzx_sha256": "384937c36487217bca7a33bf5e64d1de3d9e8a841408f638e77cad71b06c0a04",
+      "train_years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013
+      ],
+      "validation_years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "baseline_models": {
+        "0": "benchmark_results/054_00_hla_lowIC_expanded_action_maskableppo/models/HLA/HLA_half_split_stress_aware_maskableppo_seed0_ckpt100000.zip",
+        "1": "benchmark_results/8hl01_hl_seed1_8seed/models/HLA/HLA_half_split_stress_aware_maskableppo_seed1_ckpt100000.zip",
+        "2": "benchmark_results/8hl02_hl_seed2_8seed/models/HLA/HLA_half_split_stress_aware_maskableppo_seed2_ckpt100000.zip",
+        "3": "benchmark_results/8hl03_hl_seed3_8seed/models/HLA/HLA_half_split_stress_aware_maskableppo_seed3_ckpt100000.zip",
+        "4": "benchmark_results/8hl04_hl_seed4_8seed/models/HLA/HLA_half_split_stress_aware_maskableppo_seed4_ckpt100000.zip",
+        "5": "benchmark_results/8hl05_hl_seed5_8seed/models/HLA/HLA_half_split_stress_aware_maskableppo_seed5_ckpt100000.zip",
+        "6": "benchmark_results/8hl06_hl_seed6_8seed/models/HLA/HLA_half_split_stress_aware_maskableppo_seed6_ckpt100000.zip",
+        "7": "benchmark_results/8hl07_hl_seed7_8seed/models/HLA/HLA_half_split_stress_aware_maskableppo_seed7_ckpt100000.zip"
+      },
+      "baseline_runs": {
+        "0": "benchmark_results/054_00_hla_lowIC_expanded_action_maskableppo",
+        "1": "benchmark_results/8hl01_hl_seed1_8seed",
+        "2": "benchmark_results/8hl02_hl_seed2_8seed",
+        "3": "benchmark_results/8hl03_hl_seed3_8seed",
+        "4": "benchmark_results/8hl04_hl_seed4_8seed",
+        "5": "benchmark_results/8hl05_hl_seed5_8seed",
+        "6": "benchmark_results/8hl06_hl_seed6_8seed",
+        "7": "benchmark_results/8hl07_hl_seed7_8seed"
+      },
+      "baseline_metadata": [
+        {
+          "seed": 0,
+          "sha256": "8841571f6b18d98b4e490fa1fcf7d7985e066ff5e3f3bdcdd9e6cf47b9373606",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1,
+          "sha256": "bfe902c4dc8d368cf0692c02cb0a7dc4130c163f8da131f4919778f86230f056",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 2,
+          "sha256": "a4fd3887b2c8bf10c5cf594ee26f06695062a06ffc07a9b5622cd6c64dcb0ccd",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 3,
+          "sha256": "ef9b31c654a14e66a2fa04e767920b6aeb54bbeefd5a774f385c78c214475056",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 4,
+          "sha256": "b7cbce3356faad82757781a23fbe4d8da94ee05acd7a19aec67cedf6cf07f4b7",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 5,
+          "sha256": "a126d5685edc2eb44b18086acb70c7ae44fc715825496fc8035fd3b91e369ab9",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 6,
+          "sha256": "4564a34dd65f69722d18f3fc9996029cc31c890780790e0af685a73e8c701b2a",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 7,
+          "sha256": "6d4e209ef3d5fd67c2a98a3103ced3e2e0893e11df0f8c00a6ac753313cd7e74",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        }
+      ],
+      "base_observation_dim": 24
+    },
+    "LC": {
+      "station": "LCA",
+      "input_profile": "lowIC",
+      "input_root": "DSSAT_auto_validation/multisite_new_cultivar_inputs_013_lowIC_manual",
+      "source_mzx": "DSSAT_auto_validation/multisite_new_cultivar_inputs_013_lowIC_manual/LC/CNLC0801.MZX",
+      "source_mzx_sha256": "02e0e013597682e6f77b4b914e895a6ed4267142bfa928c21c14c742b41f2d72",
+      "train_years": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013
+      ],
+      "validation_years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "baseline_models": {
+        "0": "benchmark_results/053_00_lca_lowIC_expanded_action_maskableppo/models/LCA/LCA_half_split_stress_aware_maskableppo_seed0_ckpt100000.zip",
+        "1": "benchmark_results/231_lc_seed1_lca_lowIC_expanded_action_maskableppo_seed1_extension/models/LCA/LCA_half_split_stress_aware_maskableppo_seed1_ckpt100000.zip",
+        "2": "benchmark_results/231_lc_seed2_lca_lowIC_expanded_action_maskableppo_seed2_extension/models/LCA/LCA_half_split_stress_aware_maskableppo_seed2_ckpt100000.zip",
+        "3": "benchmark_results/231_lc_seed3_lca_lowIC_expanded_action_maskableppo_seed3_extension/models/LCA/LCA_half_split_stress_aware_maskableppo_seed3_ckpt100000.zip",
+        "4": "benchmark_results/231_lc_seed4_lca_lowIC_expanded_action_maskableppo_seed4_extension/models/LCA/LCA_half_split_stress_aware_maskableppo_seed4_ckpt100000.zip",
+        "5": "benchmark_results/231_lc_seed5_lca_lowIC_expanded_action_maskableppo_seed5_extension/models/LCA/LCA_half_split_stress_aware_maskableppo_seed5_ckpt100000.zip",
+        "6": "benchmark_results/231_lc_seed6_lca_lowIC_expanded_action_maskableppo_seed6_extension/models/LCA/LCA_half_split_stress_aware_maskableppo_seed6_ckpt100000.zip",
+        "7": "benchmark_results/231_lc_seed7_lca_lowIC_expanded_action_maskableppo_seed7_extension/models/LCA/LCA_half_split_stress_aware_maskableppo_seed7_ckpt100000.zip"
+      },
+      "baseline_runs": {
+        "0": "benchmark_results/053_00_lca_lowIC_expanded_action_maskableppo",
+        "1": "benchmark_results/231_lc_seed1_lca_lowIC_expanded_action_maskableppo_seed1_extension",
+        "2": "benchmark_results/231_lc_seed2_lca_lowIC_expanded_action_maskableppo_seed2_extension",
+        "3": "benchmark_results/231_lc_seed3_lca_lowIC_expanded_action_maskableppo_seed3_extension",
+        "4": "benchmark_results/231_lc_seed4_lca_lowIC_expanded_action_maskableppo_seed4_extension",
+        "5": "benchmark_results/231_lc_seed5_lca_lowIC_expanded_action_maskableppo_seed5_extension",
+        "6": "benchmark_results/231_lc_seed6_lca_lowIC_expanded_action_maskableppo_seed6_extension",
+        "7": "benchmark_results/231_lc_seed7_lca_lowIC_expanded_action_maskableppo_seed7_extension"
+      },
+      "baseline_metadata": [
+        {
+          "seed": 0,
+          "sha256": "ee9b2366c21df4be81200a2a14bbd0ceeb59e38ed84cd3e57aa2afce82d474f9",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1,
+          "sha256": "b2535f77ff57175c6b4718edff74f07d0edc74c1216f5ffca07374eaca667c03",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 2,
+          "sha256": "07cc26a39a1ff39e582c7703efd9b9327799a44d2e5e6f7552bf67d3e3288e0f",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 3,
+          "sha256": "430b8cc649526450cfa1ad83735c3efd4662b6fbe8e25bae5d60af811ddabea7",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 4,
+          "sha256": "ac0941a9d298757ab973b1d36a33be9549d4dd42a98abf8c4d6295a1a0f93a9f",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 5,
+          "sha256": "80805da8cf68dc9df1e1bb6fef8bcff51a163298adcd909b01b95b68d67917be",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 6,
+          "sha256": "968973bc974c8ea4963ed5a45831c8c08a1a9927fe0519dacbb7d4d4ed7b6787",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 7,
+          "sha256": "6bee371bb5b3a70d85684468cc29e5f19fae521abdadca3e280a095b0d29fb08",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        }
+      ],
+      "base_observation_dim": 26
+    },
+    "YC": {
+      "station": "YCA",
+      "input_profile": "lowIC",
+      "input_root": "DSSAT_auto_validation/multisite_new_cultivar_inputs_013_lowIC_manual",
+      "source_mzx": "DSSAT_auto_validation/multisite_new_cultivar_inputs_013_lowIC_manual/YC/CNYC0801.MZX",
+      "source_mzx_sha256": "5070b63b92b953ce72cf2bb5734927b050d262986f72f9926809e73d0b53023d",
+      "train_years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013
+      ],
+      "validation_years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "baseline_models": {
+        "0": "results/yc_random_weather_ppo/004_03/training_verified/historical/ppo_seed_0/models/checkpoint_100000.zip",
+        "1": "results/yc_random_weather_ppo/004_03/training_verified/historical/ppo_seed_1/models/checkpoint_100000.zip",
+        "2": "results/yc_random_weather_ppo/004_03/training_verified/historical/ppo_seed_2/models/checkpoint_100000.zip",
+        "3": "results/yc_random_weather_ppo/004_05/training/historical/ppo_seed_3/models/checkpoint_100000.zip",
+        "4": "results/yc_random_weather_ppo/004_05/training/historical/ppo_seed_4/models/checkpoint_100000.zip",
+        "5": "results/yc_random_weather_ppo/004_05/training/historical/ppo_seed_5/models/checkpoint_100000.zip",
+        "6": "results/yc_random_weather_ppo/004_05/training/historical/ppo_seed_6/models/checkpoint_100000.zip",
+        "7": "results/yc_random_weather_ppo/004_05/training/historical/ppo_seed_7/models/checkpoint_100000.zip"
+      },
+      "baseline_runs": {
+        "0": "results/yc_random_weather_ppo/004_03/training_verified/historical/ppo_seed_0",
+        "1": "results/yc_random_weather_ppo/004_03/training_verified/historical/ppo_seed_1",
+        "2": "results/yc_random_weather_ppo/004_03/training_verified/historical/ppo_seed_2",
+        "3": "results/yc_random_weather_ppo/004_05/training/historical/ppo_seed_3",
+        "4": "results/yc_random_weather_ppo/004_05/training/historical/ppo_seed_4",
+        "5": "results/yc_random_weather_ppo/004_05/training/historical/ppo_seed_5",
+        "6": "results/yc_random_weather_ppo/004_05/training/historical/ppo_seed_6",
+        "7": "results/yc_random_weather_ppo/004_05/training/historical/ppo_seed_7"
+      },
+      "baseline_metadata": [
+        {
+          "seed": 0,
+          "sha256": "644258e923bc1e0f8808e9d2c08eaf4f8ee3af16d9140e31bb84b87a6a270390",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1,
+          "sha256": "f4638adb9ab20d084dad62c3aadea567ce83dda8016c8de10ceec539eb8a84b0",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 2,
+          "sha256": "d7ee11659391f59b920d233696e3e489e0c84044315bcd648a547d24cb118669",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 3,
+          "sha256": "2d09e98fd18d9b5c5c70a3585dad91f330ef44dc4e831fb9769fb358aa594a71",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 4,
+          "sha256": "66e6ef2e9011a54e5e5fcc464cb37c6b56286c9fba8c6da57e1ac14adafe5f62",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 5,
+          "sha256": "db6ff84fec310c398fad3ad80a38a0a028076a7464873dbebf719c913c9a7253",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 6,
+          "sha256": "fef77296a2c9baf0f01d8a6a9d60815abb0fe746997c3a204e3c04e074d53056",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 7,
+          "sha256": "151d3f8ca87473ad1a59f42cce422d1dea47279628cbe121dc3d26e9334e581b",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        }
+      ],
+      "base_observation_dim": 22
+    },
+    "FQ": {
+      "station": "FQA",
+      "input_profile": "originIC",
+      "input_root": "DSSAT_auto_validation/multisite_new_cultivar_inputs_013",
+      "source_mzx": "DSSAT_auto_validation/multisite_new_cultivar_inputs_013/FQ/CNFQ0801.MZX",
+      "source_mzx_sha256": "3bfe509af06d2c724b0635d0150ba31544d338039634ba6cc98b64d1c8422135",
+      "train_years": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013
+      ],
+      "validation_years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "baseline_models": {
+        "0": "benchmark_results/051_00_fqa_originIC_expanded_action_maskableppo/models/FQA/FQA_half_split_stress_aware_maskableppo_seed0_ckpt100000.zip",
+        "1": "benchmark_results/8fq01_fq_seed1_8seed/models/FQA/FQA_half_split_stress_aware_maskableppo_seed1_ckpt100000.zip",
+        "2": "benchmark_results/8fq02_fq_seed2_8seed/models/FQA/FQA_half_split_stress_aware_maskableppo_seed2_ckpt100000.zip",
+        "3": "benchmark_results/8fq03_fq_seed3_8seed/models/FQA/FQA_half_split_stress_aware_maskableppo_seed3_ckpt100000.zip",
+        "4": "benchmark_results/8fq04_fq_seed4_8seed/models/FQA/FQA_half_split_stress_aware_maskableppo_seed4_ckpt100000.zip",
+        "5": "benchmark_results/8fq05_fq_seed5_8seed/models/FQA/FQA_half_split_stress_aware_maskableppo_seed5_ckpt100000.zip",
+        "6": "benchmark_results/8fq06_fq_seed6_8seed/models/FQA/FQA_half_split_stress_aware_maskableppo_seed6_ckpt100000.zip",
+        "7": "benchmark_results/20261012fq7_fq_seed7_historical_completion/models/FQA/FQA_half_split_stress_aware_maskableppo_seed7_ckpt100000.zip"
+      },
+      "baseline_runs": {
+        "0": "benchmark_results/051_00_fqa_originIC_expanded_action_maskableppo",
+        "1": "benchmark_results/8fq01_fq_seed1_8seed",
+        "2": "benchmark_results/8fq02_fq_seed2_8seed",
+        "3": "benchmark_results/8fq03_fq_seed3_8seed",
+        "4": "benchmark_results/8fq04_fq_seed4_8seed",
+        "5": "benchmark_results/8fq05_fq_seed5_8seed",
+        "6": "benchmark_results/8fq06_fq_seed6_8seed",
+        "7": "benchmark_results/20261012fq7_fq_seed7_historical_completion"
+      },
+      "baseline_metadata": [
+        {
+          "seed": 0,
+          "sha256": "4b3e6264d099f46e5bbe7ed34cf6617c71f46454bdd3931364284a7f71e5fe31",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 1,
+          "sha256": "e82770fb38b438d8ebd82d30b0a54bdadd04a4f6652e534172a3175afd824047",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 2,
+          "sha256": "e4f64959f690f33cac1b6578ed32c9b76ecbca04b1ed227ba5233a7d720e703a",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 3,
+          "sha256": "18da299aac8445a599712e1de25fcf1a3febb6780a78882e1ea778bab1090fd8",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 4,
+          "sha256": "7a3045d4be9fb23f84857c953618014dd351044a51e95fc5a57bcbecb685cec4",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 5,
+          "sha256": "2a77fe93fc4c43f404ad7da2c7a912c6dcaa583465659ef67383d5da3bafb1ed",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 6,
+          "sha256": "1b7afdc64f5b9d806a3f0bb0f8aaeb2315331e4eda464281e4ad4c625ad01542",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        },
+        {
+          "seed": 7,
+          "sha256": "78d1e2d9ad5e54d8971ebf35947e3b61f241cd8fb7d50b058c984163b318ae96",
+          "ppo": {
+            "n_steps": 144,
+            "batch_size": 144,
+            "n_epochs": 5,
+            "gamma": 1.0,
+            "gae_lambda": 1.0,
+            "ent_coef": 0.01,
+            "learning_rate": 0.0003,
+            "policy_kwargs": {
+              "net_arch": [
+                64,
+                64
+              ]
+            }
+          }
+        }
+      ],
+      "base_observation_dim": 23
+    },
+    "SY": {
+      "station": "SYA",
+      "input_profile": "originIC",
+      "input_root": "DSSAT_auto_validation/multisite_new_cultivar_inputs_013",
+      "source_mzx": "DSSAT_auto_validation/multisite_new_cultivar_inputs_013/SY/CNSY1201.MZX",
+      "base_observation_dim": 25,
+      "train_years": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013
+      ],
+      "source_mzx_sha256": "20b071bc49549cbf561be3aae81caa355aa0582564db524e17d68ab6a274418a"
+    }
+  },
+  "augmentation": {
+    "method": "training_only_rainfall_window_perturbation",
+    "weather_seed": 20261104,
+    "variants": [
+      {
+        "name": "original",
+        "rain_multiplier": 1.0,
+        "window": "none",
+        "pseudo_year_group": 0
+      },
+      {
+        "name": "early_dry",
+        "rain_multiplier": 0.5,
+        "window": "dap_1_30",
+        "pseudo_year_group": 1
+      },
+      {
+        "name": "mid_dry",
+        "rain_multiplier": 0.5,
+        "window": "dap_31_60",
+        "pseudo_year_group": 2
+      },
+      {
+        "name": "late_dry",
+        "rain_multiplier": 0.5,
+        "window": "dap_61_90",
+        "pseudo_year_group": 3
+      },
+      {
+        "name": "early_wet",
+        "rain_multiplier": 1.5,
+        "window": "dap_1_30",
+        "pseudo_year_group": 4
+      },
+      {
+        "name": "mid_wet",
+        "rain_multiplier": 1.5,
+        "window": "dap_31_60",
+        "pseudo_year_group": 5
+      }
+    ]
+  },
+  "memory": {
+    "minimum_host_mib": 1536,
+    "worker_rss_limit_mib": 1024
+  },
+  "forecast": "perfect_rolling7d_D_to_Dplus6",
+  "notes": "Single PPO simultaneously uses augmented driver weather and matching perfect rolling7d forecasts. No separate arms scheduled."
+}

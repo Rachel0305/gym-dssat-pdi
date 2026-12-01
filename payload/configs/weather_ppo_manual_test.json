@@ -1,0 +1,173 @@
+{
+  "experiment_name": "integration_check01",
+  "output_dir": "results/weather_ppo_manual",
+  "sites": {
+    "SY": {
+      "input_dir": "training_inputs/weather_ppo/SY",
+      "template_file": "CNSY1201.MZX",
+      "train_years": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013
+      ],
+      "base_observation_dim": 25,
+      "station": "SYA",
+      "input_profile": "originIC"
+    },
+    "HL": {
+      "input_dir": "training_inputs/weather_ppo/HL",
+      "template_file": "CNHL0701_corrected_IC123.MZX",
+      "train_years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013
+      ],
+      "base_observation_dim": 24,
+      "station": "HLA",
+      "input_profile": "lowIC"
+    },
+    "LC": {
+      "input_dir": "training_inputs/weather_ppo/LC",
+      "template_file": "CNLC0801.MZX",
+      "train_years": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013
+      ],
+      "base_observation_dim": 26,
+      "station": "LCA",
+      "input_profile": "lowIC"
+    },
+    "FQ": {
+      "input_dir": "training_inputs/weather_ppo/FQ",
+      "template_file": "CNFQ0801.MZX",
+      "train_years": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013
+      ],
+      "base_observation_dim": 23,
+      "station": "FQA",
+      "input_profile": "originIC"
+    },
+    "YC": {
+      "input_dir": "training_inputs/weather_ppo/YC",
+      "template_file": "CNYC0801.MZX",
+      "train_years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013
+      ],
+      "base_observation_dim": 22,
+      "station": "YCA",
+      "input_profile": "lowIC"
+    }
+  },
+  "site_order": [
+    "SY"
+  ],
+  "seeds": [
+    0
+  ],
+  "total_timesteps": 32,
+  "smoke_timesteps": 32,
+  "recovery_interval": 1008,
+  "ppo": {
+    "learning_rate": 0.0003,
+    "gamma": 1.0,
+    "gae_lambda": 1.0,
+    "n_steps": 16,
+    "batch_size": 16,
+    "n_epochs": 1,
+    "ent_coef": 0.01,
+    "clip_range": 0.2,
+    "net_arch": [
+      64,
+      64
+    ]
+  },
+  "weather_augmentation": {
+    "method": "training_only_rainfall_window_perturbation",
+    "weather_seed": 20261104,
+    "variants": [
+      {
+        "name": "original",
+        "rain_multiplier": 1.0,
+        "window": "none",
+        "pseudo_year_group": 0
+      },
+      {
+        "name": "early_dry",
+        "rain_multiplier": 0.5,
+        "window": "dap_1_30",
+        "pseudo_year_group": 1
+      },
+      {
+        "name": "mid_dry",
+        "rain_multiplier": 0.5,
+        "window": "dap_31_60",
+        "pseudo_year_group": 2
+      },
+      {
+        "name": "late_dry",
+        "rain_multiplier": 0.5,
+        "window": "dap_61_90",
+        "pseudo_year_group": 3
+      },
+      {
+        "name": "early_wet",
+        "rain_multiplier": 1.5,
+        "window": "dap_1_30",
+        "pseudo_year_group": 4
+      },
+      {
+        "name": "mid_wet",
+        "rain_multiplier": 1.5,
+        "window": "dap_31_60",
+        "pseudo_year_group": 5
+      }
+    ]
+  },
+  "forecast": {
+    "mode": "perfect_rolling7d",
+    "note": "Same augmented WTH drives DSSAT and provides the forecast; D through D+6 after last observed day."
+  },
+  "memory": {
+    "minimum_host_mib": 1536,
+    "worker_rss_limit_mib": 1024
+  },
+  "container": "nifty_taussig",
+  "container_python": "/opt/gym_dssat_pdi/bin/python"
+}

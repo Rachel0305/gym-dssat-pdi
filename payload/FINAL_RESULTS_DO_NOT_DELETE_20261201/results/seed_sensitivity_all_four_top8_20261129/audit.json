@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "png_figures": 9,
+  "pdf_figures": 9,
+  "selected_models": 160,
+  "annual_rows": 1617,
+  "years": "FQ 9 (exclude 2018); others 10 (2014-2023)",
+  "methods": [
+    "R3",
+    "PPO Top 8",
+    "A2C",
+    "DQN"
+  ],
+  "model_identity_matches_latest_selection": true,
+  "event_totals_match_annual": true,
+  "wp_et_checked_against_etcp_for_r3_a2c_dqn": true,
+  "no_training_or_simulation": true
+}

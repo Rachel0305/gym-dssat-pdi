@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "annual_seasons": 1200,
+  "selected_models": 120,
+  "annual_figures": 5,
+  "case_figures": 5,
+  "forecast_figures": 20,
+  "seven_day_pairs": 20,
+  "reused_forecast_pairs": 15,
+  "new_forecast_pairs": 5,
+  "ppo_source_unchanged": true
+}

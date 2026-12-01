@@ -1,0 +1,22 @@
+           min  max
+method             
+A2C          8    8
+DQN          8    8
+Expert       1    1
+PPO Top 8    8    8
+R3           8    8
+C:\Users\DELL\gym_workspace\gym_dssat_pdi_bingo\gym-dssat-pdi\forecast_desk\all_four_top8_rain7_20261128\097_FQ_PPO_2023
+C:\Users\DELL\gym_workspace\gym_dssat_pdi_bingo\gym-dssat-pdi\forecast_desk\all_four_top8_rain7_20261128\097_HL_PPO_2023
+C:\Users\DELL\gym_workspace\gym_dssat_pdi_bingo\gym-dssat-pdi\forecast_desk\all_four_top8_rain7_20261128\097_LC_PPO_2023
+C:\Users\DELL\gym_workspace\gym_dssat_pdi_bingo\gym-dssat-pdi\forecast_desk\all_four_top8_rain7_20261128\097_SY_PPO_2023
+C:\Users\DELL\gym_workspace\gym_dssat_pdi_bingo\gym-dssat-pdi\forecast_desk\all_four_top8_rain7_20261128\097_YC_PPO_2023
+C:\Users\DELL\gym_workspace\gym_dssat_pdi_bingo\gym-dssat-pdi\forecast_desk\all_four_top8_rain7_20261128\097_FQ_R3_2023
+C:\Users\DELL\gym_workspace\gym_dssat_pdi_bingo\gym-dssat-pdi\forecast_desk\all_four_top8_rain7_20261128\097_FQ_DQN_2023
+FORECAST FQ A2C control
+Traceback (most recent call last):
+  File "C:\Users\DELL\gym_workspace\gym_dssat_pdi_bingo\gym-dssat-pdi\scripts\build_all_four_top8_20261128_generated.py", line 93, in <module>
+    with (FD/f'{site}_{method}_{arm}.log').open('w') as log:subprocess.run(cmd,cwd=R,stdout=log,stderr=subprocess.STDOUT,check=True)
+                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\anaconda3\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['docker', 'exec', '-e', 'OMP_NUM_THREADS=1', '-e', 'MKL_NUM_THREADS=1', '-e', 'OPENBLAS_NUM_THREADS=1', '-w', '/workspaces/gym-dssat-pdi', 'nifty_taussig', '/opt/gym_dssat_pdi/bin/python', 'five_site_masked_r3_forecast/local_all_four_top8_rain7_20261128.py', 'control', 'FQ', 'A2C', '2023']' returned non-zero exit status 2.

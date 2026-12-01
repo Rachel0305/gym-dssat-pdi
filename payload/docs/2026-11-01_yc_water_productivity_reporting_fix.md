@@ -1,0 +1,15 @@
+# YC补充批次水氮生产率自动报告修正
+
+日期：2026-11-01。
+
+此前新增seed评价入口只输出产量与投入，未保存ETCP，导致WP_ET需要额外回放。这是输出链路遗漏，不是该指标不重要。
+
+今后每个seed完成十年评价，主动报告产量、灌溉量、施氮量、PFP_N与WP_ET。PFP_N为籽粒产量/施氮量，零氮时未定义，不等同于吸氮效率NUE。WP_ET以实际作物季ETCP为分母，单位kg/m³，不能用灌溉量代替ETCP。
+
+新增脚本scripts/yc_evaluation_resource_metrics_20261101.py在正常评价每年结束时复制Summary.OUT并提取与该年产量匹配的最终记录，额外保存annual_resource_metrics.csv，不修改原始evaluation_episode_level.csv。WP_ET_kg_m3沿用项目Summary.OUT的YPEM换算口径，WP_ET_recomputed_kg_m3同时保留精确产量/(10×ETCP)核对值。PFP_N按精确产量/施氮量计算，和原Summary.OUT舍入字段可有微小差异。十年均值为年度生产率的算术均值。
+
+scripts/collect_yc_resource_metrics_20261101.py串行补齐旧入口已完成的seed；seed8复用已有快照指标，无需再模拟。其他缺少ETCP快照的已完成seed仅回放评价，不训练，并将十个年度产量与原评价逐一核对，绝对误差容许1e-5。后续worker调用新版入口，直接在正常评价中提取，无需重复回放。所有原始结果保留。
+
+聚合表：2V02/results/yc_historical_seed8_15_20261101/resource_metrics/seed_mean_metrics.csv；逐年表annual_metrics_all_completed.csv；补算日志resource_metrics_collector.log。脚本低优先级、单进程、单线程运行；不调参、不改变策略、不重训。原启动脚本已备份至backups/yc_seed_recovery_20261101/runner_before_etcp_capture.py。
+
+每10分钟监控已更新：新seed评价完成时主动汇报五项指标；ETCP补算尚未完成须明确待补，后续补报。自动监控不自行追加回放或训练。

@@ -1,0 +1,162 @@
+[
+  {
+    "steps": 95,
+    "yield_kg_ha": 1384.3954467773438,
+    "irrigation_mm": 60.0,
+    "nitrogen_kg_ha": 200.0,
+    "reward": -5.265519409179696,
+    "expected": -5.265519409179689
+  },
+  {
+    "steps": 102,
+    "yield_kg_ha": 6476.0064697265625,
+    "irrigation_mm": 75.0,
+    "nitrogen_kg_ha": 80.0,
+    "reward": 877.5090222167969,
+    "expected": 877.5090222167969
+  },
+  {
+    "steps": 117,
+    "yield_kg_ha": 9022.53662109375,
+    "irrigation_mm": 90.0,
+    "nitrogen_kg_ha": 160.0,
+    "reward": 1200.1607861328125,
+    "expected": 1200.1607861328125
+  },
+  {
+    "steps": 103,
+    "yield_kg_ha": 7255.0286865234375,
+    "irrigation_mm": 105.0,
+    "nitrogen_kg_ha": 240.0,
+    "reward": 841.1945324707032,
+    "expected": 841.1945324707032
+  },
+  {
+    "steps": 103,
+    "yield_kg_ha": 4827.421569824219,
+    "irrigation_mm": 90.0,
+    "nitrogen_kg_ha": 240.0,
+    "reward": 474.1326080322266,
+    "expected": 474.1326080322266
+  },
+  {
+    "steps": 95,
+    "yield_kg_ha": 1416.8327331542969,
+    "irrigation_mm": 90.0,
+    "nitrogen_kg_ha": 240.0,
+    "reward": -64.74042816162111,
+    "expected": -64.74042816162113
+  },
+  {
+    "steps": 97,
+    "yield_kg_ha": 2506.3868713378906,
+    "irrigation_mm": 105.0,
+    "nitrogen_kg_ha": 240.0,
+    "reward": 90.90912567138668,
+    "expected": 90.90912567138666
+  },
+  {
+    "steps": 98,
+    "yield_kg_ha": 5626.358642578125,
+    "irrigation_mm": 120.0,
+    "nitrogen_kg_ha": 200.0,
+    "reward": 598.9646655273438,
+    "expected": 598.9646655273438
+  },
+  {
+    "steps": 96,
+    "yield_kg_ha": 8774.920654296875,
+    "irrigation_mm": 120.0,
+    "nitrogen_kg_ha": 240.0,
+    "reward": 1064.8374633789062,
+    "expected": 1064.8374633789062
+  },
+  {
+    "steps": 102,
+    "yield_kg_ha": 7203.0499267578125,
+    "irrigation_mm": 75.0,
+    "nitrogen_kg_ha": 240.0,
+    "reward": 865.9818884277344,
+    "expected": 865.9818884277344
+  },
+  {
+    "steps": 117,
+    "yield_kg_ha": 8797.420043945312,
+    "irrigation_mm": 45.0,
+    "nitrogen_kg_ha": 240.0,
+    "reward": 1150.8923669433595,
+    "expected": 1150.8923669433593
+  },
+  {
+    "steps": 98,
+    "yield_kg_ha": 6379.029541015625,
+    "irrigation_mm": 60.0,
+    "nitrogen_kg_ha": 200.0,
+    "reward": 783.8866674804688,
+    "expected": 783.8866674804688
+  },
+  {
+    "steps": 97,
+    "yield_kg_ha": 524.9412155151367,
+    "irrigation_mm": 45.0,
+    "nitrogen_kg_ha": 120.0,
+    "reward": -61.3592879486084,
+    "expected": -61.35928794860842
+  },
+  {
+    "steps": 95,
+    "yield_kg_ha": 1140.4004669189453,
+    "irrigation_mm": 75.0,
+    "nitrogen_kg_ha": 200.0,
+    "reward": -60.31672622680668,
+    "expected": -60.31672622680665
+  },
+  {
+    "steps": 96,
+    "yield_kg_ha": 8826.746826171875,
+    "irrigation_mm": 90.0,
+    "nitrogen_kg_ha": 200.0,
+    "reward": 1137.6259985351562,
+    "expected": 1137.6259985351562
+  },
+  {
+    "steps": 117,
+    "yield_kg_ha": 7786.3446044921875,
+    "irrigation_mm": 195.0,
+    "nitrogen_kg_ha": 200.0,
+    "reward": 857.7424475097657,
+    "expected": 857.7424475097657
+  },
+  {
+    "steps": 102,
+    "yield_kg_ha": 6324.4854736328125,
+    "irrigation_mm": 90.0,
+    "nitrogen_kg_ha": 160.0,
+    "reward": 773.8687048339845,
+    "expected": 773.8687048339845
+  },
+  {
+    "steps": 117,
+    "yield_kg_ha": 9012.741088867188,
+    "irrigation_mm": 180.0,
+    "nitrogen_kg_ha": 240.0,
+    "reward": 1036.4130920410157,
+    "expected": 1036.4130920410157
+  },
+  {
+    "steps": 97,
+    "yield_kg_ha": 1476.6416931152344,
+    "irrigation_mm": 90.0,
+    "nitrogen_kg_ha": 240.0,
+    "reward": -55.290612487792984,
+    "expected": -55.29061248779301
+  },
+  {
+    "steps": 102,
+    "yield_kg_ha": 7331.75537109375,
+    "irrigation_mm": 120.0,
+    "nitrogen_kg_ha": 240.0,
+    "reward": 836.8173486328125,
+    "expected": 836.8173486328125
+  }
+]

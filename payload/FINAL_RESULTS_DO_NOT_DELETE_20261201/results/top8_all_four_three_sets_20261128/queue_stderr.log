@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\DELL\gym_workspace\gym_dssat_pdi_bingo\gym-dssat-pdi\scripts\update_all_four_top8_20261128.py", line 45, in <module>
+    with (B/'build.log').open('w') as log:subprocess.run(['python',str(entry)],cwd=R,stdout=log,stderr=subprocess.STDOUT,check=True)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\anaconda3\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['python', 'C:\\Users\\DELL\\gym_workspace\\gym_dssat_pdi_bingo\\gym-dssat-pdi\\scripts\\build_all_four_top8_20261128_generated.py']' returned non-zero exit status 1.

@@ -1,0 +1,4 @@
+fatal error: runtime: cannot allocate memory
+
+runtime stack:
+runtime.throw({0x7ff6c2d7d2fa?, 0xffffffffffffe000?})

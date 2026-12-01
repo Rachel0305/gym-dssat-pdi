@@ -1,0 +1,83 @@
+{
+  "analysis_id": "066_benefit_reliability_20261019",
+  "status": "post_hoc_rules_fixed_before_new_core_table_computation",
+  "data_already_seen": true,
+  "not_preregistered": true,
+  "input_version": "2V02",
+  "sites": ["SY", "LC", "YC", "HL", "FQ"],
+  "regimes": ["historical", "augmented"],
+  "seeds": [0, 1, 2, 3, 4, 5, 6, 7],
+  "checkpoint": 100000,
+  "years": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023],
+  "baseline_scenarios": ["official_extension_expert", "recorded_farmer_template"],
+  "primary_reference": "Select one real scenario per site with the larger ten-year mean yield; tie goes to expert. Its own annual yields, irrigation and N are used, never a per-year maximum or mixed resource envelope.",
+  "numerical_comparison_tolerance": 1e-8,
+  "primary_exploratory_benefit_rules": {
+    "yield_gain": {
+      "minimum_mean_yield_gain_percent": 1.0,
+      "resource_restriction_at_initial_stage": false,
+      "interpretation": "working effect-size reference, not agronomically validated success"
+    },
+    "yield_preserving_saving": {
+      "maximum_mean_yield_loss_percent": 5.0,
+      "maximum_irrigation_increase_mm": 0.0,
+      "maximum_nitrogen_increase_kg_ha": 0.0,
+      "minimum_reduction_percent_in_at_least_one_input": 10.0,
+      "require_strict_positive_saving": true
+    },
+    "branches_may_overlap": true,
+    "union_counts_deduplicate_policy_ids": true
+  },
+  "operational_flags": {
+    "small_event_maximum_dose_mm": 15.0,
+    "flag_if_small_event_fraction_exceeds": 0.6666666666666666,
+    "frequency_reference": "official_extension_expert for all benefit-reference analyses; this is an explicitly separate historical operating reference, not a mixed yield-resource baseline",
+    "flag_if_irrigation_frequency_exceeds_expert_ratio": 1.5,
+    "flag_if_complete_annual_sequence_is_identical_in_all_ten_years": true,
+    "zero_irrigation_small_event_fraction": "undefined; no small-event flag; retain no-irrigation indicator",
+    "no_site_exception": true,
+    "no_prior_candidate_anchor": true,
+    "interpretation": "exploratory descriptive flags, not field infeasibility decisions"
+  },
+  "funnel": {
+    "gain_branch": ["yield_gain", "then neither input exceeds the benefit reference", "then no operational flag"],
+    "saving_branch": ["within mean yield loss tolerance", "then neither input exceeds benefit reference and at least one decreases by required fraction", "then no operational flag"],
+    "final_label": "policies satisfying this round's post-hoc fixed conditions, not deployment recommendations",
+    "report_overlap_and_retention": true
+  },
+  "uncertainty": {
+    "seed_success_fraction_interval": "95% Wilson interval under a conditional independent Bernoulli training-repeat model; not calibrated deployment probability",
+    "weather_yield_difference_interval": "95% independent-cohort Welch t interval; compare with previous seed-percentile-bootstrap interval; no pooled multi-site treatment effect",
+    "year_statistics": "repeated conditions within a policy, not independent training samples",
+    "rank_correlation": "within-site Spearman descriptive association; both 16 pooled route policies and 8 per route; no causal interpretation or significance filtering"
+  },
+  "sensitivity": {
+    "gain_threshold_percent": [0.0, 0.5, 1.0, 2.0, 5.0],
+    "loss_tolerance_percent": [0.0, 1.0, 3.0, 5.0, 10.0],
+    "saving_threshold_percent": [0.0, 5.0, 10.0, 20.0],
+    "zero_gain_threshold_means": "strict numerical yield gain, not >= baseline",
+    "zero_saving_threshold_means": "at least one strictly smaller input, not both equal",
+    "no_threshold_selection_to_preserve_a_candidate": true
+  },
+  "behavior_repetition": {
+    "event_signature": "positive executed I or N events as sorted (DAP,I,N) tuples, rounded to 3 decimals; include empty-year sequence",
+    "ten_year_signature": "ordered list of year and annual signature for all ten fixed years",
+    "modal_year_fraction": "maximum count of any one full annual signature divided by ten; ties deterministic lexicographic",
+    "dose_only_modal_fraction": "same after omitting DAP but retaining application order and joint I,N doses",
+    "identical_behavior_does_not_reduce_training_replicate_count": true,
+    "identical_tested_actions_do_not_prove_identical_policy_function": true,
+    "model_identity_check": "recompute SHA256 of all 80 existing model ZIP files, without loading or running them"
+  },
+  "annual_reliability": [
+    "number of years yield exceeds the selected real reference",
+    "minimum annual percent yield difference and its year",
+    "number of years mean-rule benefit constraints hold in that individual year, descriptive only"
+  ],
+  "execution_limits": {
+    "no_training": true,
+    "no_DSSAT_simulation": true,
+    "no_model_deserialization": true,
+    "no_existing_evidence_overwrite": true,
+    "serial_small_tables_and_event_streams": true
+  }
+}
